@@ -1,0 +1,93 @@
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+}
+
+#main{
+    background-image:url("image3.avif");
+    background-size:cover;
+    background-position:center;
+    min-height:100vh;
+    position:relative;
+}
+
+#overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.75);
+}
+
+.content{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    color:white;
+    padding-top:60px;
+}
+
+.top-icon{
+    font-size:70px;
+    color:#f5c842;
+}
+
+h1{
+    font-size:40px;
+    letter-spacing:8px;
+    text-transform:uppercase;
+    margin:20px 0;
+}
+
+.tagline{
+    color:#f5c842;
+    font-size:28px;
+    letter-spacing:4px;
+}
+
+.quote{
+    font-size:32px;
+    font-style:italic;
+    margin-top:25px;
+    line-height:1.8;
+}
+
+.line{
+    width:120px;
+    height:3px;
+    background:#f5c842;
+    margin:20px auto;
+}
+
+.heart{
+    color:#f5c842;
+    font-size:40px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:220px;
+    padding:25px;
+    border-radius:15px;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.3);
+    backdrop-filter:blur(5px);
+}
+
+.card .material-icons{
+    font-size:55px;
+    color:#f5c842;
+}
+
+.card h3{
+    letter-spacing:5px;
+}
+
+.card p{
+    font-size:14px;
+}
